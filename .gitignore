@@ -1,0 +1,6 @@
+/target/
+/build/
+*.wasm
+*.zip
+__pycache__/
+*.pyc

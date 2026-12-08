@@ -1,0 +1,9 @@
+[package]
+name = "aot-transpiler"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow.workspace = true
+wasmparser.workspace = true
+wasm-encoder.workspace = true
